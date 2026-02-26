@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs / temp
+*.log
+
+# Do not commit real secrets
+config/db.php
+
+# Optional: if you use vendor later
+vendor/
